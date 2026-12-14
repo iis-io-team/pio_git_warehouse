@@ -8,13 +8,13 @@ public class FifoParcelQueue extends defaultParcelStack {
     public int popParcel() {
         while (!isEmpty())
 
-        temp.pushParcel(super.popParcel());
+            temp.pushParcel(super.popParcel());
 
         int ret = temp.popParcel();
 
         while (!temp.isEmpty())
 
-        pushParcel(temp.popParcel());
+            pushParcel(temp.popParcel());
 
         return ret;
     }
